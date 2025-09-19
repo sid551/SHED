@@ -1,0 +1,35 @@
+{
+  "name": "shed-ngo-website",
+  "version": "1.0.0",
+  "description": "S.H.E.D NGO Website - Society for Human & Environmental Development",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "simple": "npx http-server -p 8000 -c-1 -o",
+    "test": "node server.js",
+    "build": "echo 'No build step required for static site'",
+    "serve": "npx http-server -p 8000 -c-1",
+    "firebase-serve": "firebase serve --port 8000",
+    "firebase-deploy": "firebase deploy"
+  },
+  "keywords": [
+    "ngo",
+    "donation",
+    "volunteer",
+    "firebase",
+    "charity",
+    "nonprofit"
+  ],
+  "author": "S.H.E.D Organization",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/shed-ngo-website.git"
+  },
+  "homepage": "https://your-domain.com"
+}
