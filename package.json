@@ -10,6 +10,8 @@
     "test": "node server.js",
     "build": "echo 'No build step required for static site'",
     "serve": "npx http-server -p 8000 -c-1",
+    "security-check": "node security-check.js",
+    "pre-commit": "npm run security-check",
     "firebase-serve": "firebase serve --port 8000",
     "firebase-deploy": "firebase deploy"
   },

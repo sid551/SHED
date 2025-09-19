@@ -1,21 +1,68 @@
 # GitHub Setup Guide for S.H.E.D NGO Website
 
+## � **SECURITY WARNING - READ FIRST!**
+
+**⚠️ CRITICAL: Your `firebase-config.js` contains REAL API KEYS!**
+
+Before pushing to GitHub, you MUST secure your configuration:
+
+1. **Read [SECURITY.md](SECURITY.md)** for complete security guide
+2. **Follow Step 1 below** to secure your API keys
+3. **Verify .gitignore is working** before committing
+
+**Failure to do this will expose your Firebase credentials publicly!**
+
 ## 🚀 Quick Setup Commands
 
-### Step 1: Initialize Git Repository
+### Step 1: Secure Your Configuration (CRITICAL!)
+
+**⚠️ BEFORE INITIALIZING GIT - SECURE YOUR API KEYS!**
 
 ```bash
 # Navigate to your project directory
 cd SHED-main
 
+# 1. Backup your current firebase config
+copy firebase-config.js firebase-config.backup.js
+
+# 2. Replace with example template
+copy firebase-config.example.js firebase-config.js
+
+# 3. Edit firebase-config.js and add your real credentials
+# (Open the file and replace placeholder values)
+
+# 4. Create environment file (optional)
+copy .env.example .env
+# (Edit .env with your real values if using environment variables)
+```
+
+### Step 2: Initialize Git Repository
+
+```bash
 # Initialize git repository
 git init
 
-# Add all files
+# Add all files (sensitive files will be ignored by .gitignore)
 git add .
 
+# Verify no sensitive files are staged
+git status
+# Should NOT see: firebase-config.js, .env, or any *.backup files
+
 # Create initial commit
-git commit -m "Initial commit: S.H.E.D NGO Website with Firebase integration"
+git commit -m "Initial commit: S.H.E.D NGO Website with Firebase integration
+
+Features:
+- Complete authentication system (Email/Password + Google)
+- Donation platform with Firebase integration
+- Volunteer management system
+- Contact forms with real-time validation
+- Admin dashboard with analytics
+- Responsive design with accessibility features
+- Built-in testing framework
+- Error logging and monitoring
+- Production-ready deployment configuration
+- Comprehensive security measures"
 ```
 
 ### Step 2: Create GitHub Repository
